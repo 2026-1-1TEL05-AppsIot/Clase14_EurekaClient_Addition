@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: service-addition
+
+server:
+  port: 8010
+
+eureka:
+  instance:
+    prefer-ip-address: true
+    lease-renewal-interval-in-seconds: 10
+
+info:
+  app:
+    name: EurekaClient Clase14 service-addition
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,beans,loggers,info
